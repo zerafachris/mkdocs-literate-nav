@@ -305,7 +305,7 @@ Examples:
 def _iter_children_without_tail(element: etree.Element) -> Iterator[etree.Element]:
     for child in element:
         yield child
-        if child.tail:
+        if child.tail and not child.tail.isspace():
             raise LiterateNavParseError(
                 f"Expected no text after {_to_short_string(child)}, but got {child.tail!r}.",
                 element,

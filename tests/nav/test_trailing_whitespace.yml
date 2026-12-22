@@ -1,0 +1,10 @@
+files:
+  SUMMARY.md: "1. Section 1\n    * [Item1](item1.md) \n    * [Item2](item2.md)\t\n\
+    2. [Section 2](section2/index.md)  \n    * [Item](section2/item.md)   \n"
+output:
+- Section 1:
+  - Item1: item1.md
+  - Item2: item2.md
+- Section 2:
+  - section2/index.md
+  - Item: section2/item.md
